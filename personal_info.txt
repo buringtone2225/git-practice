@@ -1,2 +1,3 @@
 Name: Elena
 Favorite Subject: biology
+Learning Git is fun!
